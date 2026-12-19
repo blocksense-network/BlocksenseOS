@@ -16,7 +16,7 @@ runs:
   using: 'composite'
   steps:
     - name: Setup Nix
-      uses: metacraft-labs/nixos-modules/.github/setup-nix@main
+      uses: metacraft-labs/devops-modules/.github/setup-nix@5792ad7ad9075e433acfe56c09043fda3aa8ae29 # main (deleted branch)
       with:
         trusted-public-keys: ${{ inputs.trusted_public_keys }}
         substituters: ${{ inputs.substituters }}

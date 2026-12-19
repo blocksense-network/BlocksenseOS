@@ -57,7 +57,7 @@ Global environment variables are set at the workflow level:
 ```yaml
 env:
   NIX_CONFIG: |
-    experimental-features = nix-command flakes
+    experimental-features = nix-command flakes pipe-operators
     accept-flake-config = true
 ```
 
